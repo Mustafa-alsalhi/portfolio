@@ -161,11 +161,28 @@ export const SKILLS_DATA: readonly SkillCategory[] = [
 
 export const SERVICES_DATA: readonly ServiceItem[] = [
   {
+    id: 'erp-fullstack',
+    icon: 'erp',
+    title: {
+      ar: 'الأنظمة المتكاملة والمعمارية الخلفية',
+      en: 'Integrated ERP & Backend Architecture',
+    },
+    description: {
+      ar: 'بناء أنظمة أعمال متكاملة (ASP.NET Core + Angular + SQL Server) تشمل المحاسبة بالقيد المزدوج، المخازن، الصلاحيات متعددة الأدوار، وتعدد المؤسسات.',
+      en: 'End-to-end business platforms (ASP.NET Core + Angular + SQL Server) covering double-entry accounting, inventory control, multi-role RBAC, and multi-tenancy.',
+    },
+    deliverables: [
+      { ar: 'معمارية Clean Architecture وSOLID قابلة للتوسع', en: 'Scalable Clean Architecture & SOLID backend' },
+      { ar: 'تقارير مالية وقواعد محاسبية ومخزنية دقيقة', en: 'Accurate financial ledgers & inventory rules (FEFO)' },
+      { ar: 'تصميم قواعد بيانات SQL Server / MySQL موثوق', en: 'Reliable SQL Server / MySQL relational modeling' },
+    ],
+  },
+  {
     id: 'angular-frontend',
     icon: 'angular',
     title: {
-      ar: 'تطوير واجهات Angular المعقدة',
-      en: 'Complex Angular Frontend Engineering',
+      ar: 'واجهات الويب الاحترافية بـ Angular',
+      en: 'Enterprise Angular Web Interfaces',
     },
     description: {
       ar: 'تصميم وبناء لوحات التحكم ومنصات SaaS وERP بـ Angular الحديث وSignals، مع دعم كامل للغتين (RTL/LTR)، إمكانية الوصول (a11y)، وأداء سلس.',
@@ -178,27 +195,10 @@ export const SERVICES_DATA: readonly ServiceItem[] = [
     ],
   },
   {
-    id: 'erp-fullstack',
-    icon: 'erp',
-    title: {
-      ar: 'أنظمة ERP وإدارة الأعمال المتكاملة',
-      en: 'Integrated ERP & Business Systems',
-    },
-    description: {
-      ar: 'بناء أنظمة أعمال متكاملة (Angular + ASP.NET Core) تشمل المحاسبة بالقيد المزدوج، المخازن، الصلاحيات متعددة الأدوار، وتعدد المؤسسات.',
-      en: 'End-to-end business platforms (Angular + ASP.NET Core) covering double-entry accounting, inventory control, multi-role RBAC, and multi-tenancy.',
-    },
-    deliverables: [
-      { ar: 'معمارية Clean Architecture وSOLID قابلة للتوسع', en: 'Scalable Clean Architecture & SOLID backend' },
-      { ar: 'تقارير مالية وقواعد محاسبية ومخزنية دقيقة', en: 'Accurate financial ledgers & inventory rules (FEFO)' },
-      { ar: 'تصميم قواعد بيانات SQL Server / MySQL موثوق', en: 'Reliable SQL Server / MySQL relational modeling' },
-    ],
-  },
-  {
     id: 'mobile-apis',
     icon: 'mobile',
     title: {
-      ar: 'تطبيقات الموبايل وواجهات API الموثّقة',
+      ar: 'تطبيقات الموبايل (Flutter) وواجهات API',
       en: 'Flutter Mobile Apps & Documented APIs',
     },
     description: {

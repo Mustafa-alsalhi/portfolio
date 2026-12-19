@@ -9,12 +9,12 @@ import {
 
 export const SEO_DATA = {
   title: {
-    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور واجهات Angular وFull Stack',
-    en: 'Mustafa Alsalhi | CodeMSA — Angular Frontend & Full Stack Developer',
+    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور برمجيات متكامل (Full Stack Software Developer)',
+    en: 'Mustafa Alsalhi | CodeMSA — Full Stack Software Developer',
   } satisfies LocalizedText,
   description: {
-    ar: 'الموقع الشخصي لمطور البرمجيات مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — متخصص في تطوير واجهات Angular الحديثة وأنظمة ERP ومحاسبة القيد المزدوج بـ ASP.NET Core وتطبيقات Flutter.',
-    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Angular Frontend specialist and Full Stack Developer building ASP.NET Core ERP, double-entry accounting, and Flutter applications.',
+    ar: 'الموقع الشخصي لمطور البرمجيات المتكامل مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — تطوير أنظمة مؤسسية متكاملة ومنصات ERP وتطبيقات ويب وموبايل باستخدام ASP.NET Core وAngular وFlutter.',
+    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Full Stack Software Developer building end-to-end enterprise systems, ERP platforms, and web & mobile apps with ASP.NET Core, Angular, and Flutter.',
   } satisfies LocalizedText,
 };
 
@@ -35,8 +35,8 @@ export const COMMON_UI = {
     en: 'Skip to main content',
   } satisfies LocalizedText,
   brandTagline: {
-    ar: 'هندسة واجهات Angular وأنظمة الأعمال',
-    en: 'Angular UI & Enterprise Systems',
+    ar: 'مهندس برمجيات متكامل وأنظمة أعمال',
+    en: 'Full Stack Engineer & Enterprise Systems',
   } satisfies LocalizedText,
   toggleLanguage: {
     ar: 'التبديل إلى الإنجليزية',
@@ -106,8 +106,8 @@ export const COMMON_UI = {
 
 export const HERO_DATA = {
   availabilityBadge: {
-    ar: 'متاح لفرص Angular Frontend & Full Stack ومشاريع تطوير الأنظمة (عن بُعد / حضورياً)',
-    en: 'Available for Angular Frontend & Full Stack roles and system projects (Remote / On-site)',
+    ar: 'متاح لفرص عمل Full Stack ومشاريع تطوير الأنظمة (عن بُعد / حضورياً)',
+    en: 'Available for Full Stack roles & enterprise system projects (Remote / On-site)',
   } satisfies LocalizedText,
   greeting: {
     ar: 'مرحباً، أنا',
@@ -118,17 +118,17 @@ export const HERO_DATA = {
     en: 'Mustafa Mohammed Yaseen Saleh',
   } satisfies LocalizedText,
   rolePrefix: {
-    ar: 'مطور برمجيات متكامل ومتخصص في واجهات',
-    en: 'Full Stack Developer specializing in',
+    ar: 'مطور برمجيات متكامل |',
+    en: '',
   } satisfies LocalizedText,
-  roleKeyword: 'Angular',
+  roleKeyword: 'Full Stack Software Developer',
   roleSuffix: {
-    ar: '(Angular, ASP.NET Core & Flutter)',
-    en: '(Angular, ASP.NET Core & Flutter)',
+    ar: 'Web, Mobile & Enterprise APIs — ASP.NET Core · Angular · Flutter · SQL Server',
+    en: 'Web, Mobile & Enterprise APIs — ASP.NET Core · Angular · Flutter · SQL Server',
   } satisfies LocalizedText,
   valueStatement: {
-    ar: 'أبني واجهات Angular قابلة للتوسيع وأنظمة أعمال متكاملة تجمع بين تجربة المستخدم الدقيقة، المعمارية النظيفة، ومنطق المحاسبة والعمليات الإنتاجية.',
-    en: 'I engineer scalable Angular frontends and end-to-end business systems combining refined UX, Clean Architecture, and production-grade accounting and operations logic.',
+    ar: 'أبني أنظمة مؤسسية متكاملة، ومنصات ERP ومحاسبة قيد مزدوج، وتطبيقات ويب وموبايل مرتبطة بواجهات API آمنة وفق Clean Architecture — من تحليل متطلبات العمل وحتى النشر السحابي.',
+    en: 'Building end-to-end enterprise systems, ERP & double-entry accounting platforms, and web & mobile apps powered by secure Clean Architecture APIs—from business analysis to cloud deployment.',
   } satisfies LocalizedText,
   primaryCta: {
     ar: 'استعرض المشاريع',
@@ -178,11 +178,11 @@ export const HERO_DATA = {
       },
     },
     {
-      displayValue: { ar: 'Angular', en: 'Angular' },
-      label: { ar: 'تخصص واجهات الويب', en: 'Web Frontend Specialty' },
+      displayValue: { ar: 'Full Stack', en: 'Full Stack' },
+      label: { ar: 'تغطية متكاملة (Full Stack)', en: 'Full Stack Delivery' },
       description: {
-        ar: 'Angular 18/21, Signals & Material',
-        en: 'Angular 18/21, Signals & Material',
+        ar: 'واجهات API خلفية + ويب (Angular) + موبايل (Flutter)',
+        en: 'Backend APIs + Web (Angular) + Mobile (Flutter)',
       },
     },
     {
@@ -207,17 +207,17 @@ export const HERO_DATA = {
 export const ABOUT_DATA = {
   eyebrow: { ar: 'نبذة عني', en: 'About Me' } satisfies LocalizedText,
   title: {
-    ar: 'هندسة واجهات أمامية متقنة مدعومة بأساس برمجي متكامل',
-    en: 'Precision Frontend Engineering Backed by Full-Stack Depth',
+    ar: 'مهندس برمجيات Full Stack وبناء الأنظمة المتكاملة',
+    en: 'Full Stack Software Engineer & Systems Architect',
   } satisfies LocalizedText,
   subtitle: {
-    ar: 'بناء واجهات Angular حديثة وأنظمة إنتاجية متكاملة تعالج تحديات الأعمال المعقدة.',
-    en: 'Building modern Angular frontends and production-grade systems for complex business workflows.',
+    ar: 'من قواعد البيانات والمنطق الخلفي إلى واجهات الويب والموبايل.',
+    en: 'From relational databases and backend logic to web and mobile interfaces.',
   } satisfies LocalizedText,
   paragraphs: [
     {
-      ar: 'مطور برمجيات متكامل (Full Stack) متخصص في بناء الواجهات الأمامية بـ Angular، مع خبرة عملية في تطوير أنظمة إنتاجية متكاملة باستخدام ASP.NET Core وقواعد البيانات العلائقية وتطبيقات Flutter، تشمل منطق أعمال معقداً مثل محاسبة القيد المزدوج، وتعدد المؤسسات، وتتبع الدُفعات (FEFO)، والصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية.',
-      en: 'Full Stack Software Developer specializing in Angular frontend engineering, with hands-on experience building production-grade systems using ASP.NET Core, relational databases, and Flutter—covering complex business logic including double-entry accounting, multi-tenancy, FEFO batch tracking, role-based access control, and geo-based delivery workflows.',
+      ar: 'مطور برمجيات متكامل (Full Stack) أبني أنظمة إنتاجية شاملة تمتد من قواعد البيانات العلائقية وواجهات ASP.NET Core الآمنة، وصولاً إلى واجهات الويب الاحترافية بـ Angular وتطبيقات الموبايل بـ Flutter، لمعالجة منطق أعمال معقد مثل محاسبة القيد المزدوج، وتعدد المؤسسات، وتتبع الدُفعات (FEFO)، والصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية.',
+      en: 'Full Stack Software Developer building end-to-end production systems—from relational databases and secure ASP.NET Core APIs to responsive Angular web interfaces and Flutter mobile apps—handling complex business logic including double-entry accounting, multi-tenancy, FEFO batch tracking, role-based access control, and geo-based delivery workflows.',
     },
   ] satisfies LocalizedText[],
   quickInfoTitle: {
@@ -239,7 +239,7 @@ export const ABOUT_DATA = {
     },
     {
       label: { ar: 'التخصص الأساسي', en: 'Primary Focus' },
-      value: { ar: 'Angular Frontend & Full Stack', en: 'Angular Frontend & Full Stack' },
+      value: { ar: 'Full Stack (ASP.NET Core, Angular & Flutter)', en: 'Full Stack (ASP.NET Core, Angular & Flutter)' },
     },
     {
       label: { ar: 'اللغات', en: 'Languages' },
@@ -252,40 +252,40 @@ export const ABOUT_DATA = {
   ] satisfies QuickInfoItem[],
   pillars: [
     {
-      icon: 'angular',
+      icon: 'architecture',
       title: {
-        ar: 'واجهات Angular قابلة للتوسيع',
-        en: 'Scalable Angular Frontends',
+        ar: 'الأنظمة المتكاملة والمعمارية الخلفية',
+        en: 'End-to-End Systems & Clean Architecture',
       },
       description: {
-        ar: 'بناء تطبيقات Standalone عالية الأداء باستخدام Signals، Reactive Forms، وإدارة حالة نظيفة تدعم RTL/LTR بسلاسة.',
-        en: 'Building high-performance Standalone apps using Signals, Reactive Forms, and clean state management with seamless RTL/LTR support.',
+        ar: 'تصميم أنظمة إنتاجية وفق Clean Architecture وSOLID باستخدام ASP.NET Core وقواعد البيانات العلائقية مع قواعد محاسبية ومخزنية صارمة.',
+        en: 'Designing production systems with Clean Architecture & SOLID using ASP.NET Core and relational databases with strict accounting and inventory rules.',
+      },
+      highlights: ['ASP.NET Core', 'Clean Architecture', 'SOLID', 'Double-Entry'],
+    },
+    {
+      icon: 'angular',
+      title: {
+        ar: 'واجهات ويب احترافية بـ Angular',
+        en: 'Enterprise Angular Web Interfaces',
+      },
+      description: {
+        ar: 'بناء تطبيقات ويب ولوحات تحكم عالية الأداء باستخدام Angular الحديث وSignals وReactive Forms مع دعم سلس للغتين (RTL/LTR).',
+        en: 'Building high-performance web apps and dashboards with modern Angular, Signals, and Reactive Forms with seamless RTL/LTR support.',
       },
       highlights: ['Angular 18/21', 'Signals', 'Strict TypeScript', 'Tailwind CSS'],
     },
     {
-      icon: 'architecture',
-      title: {
-        ar: 'معمارية نظيفة ومنطق أعمال دقيق',
-        en: 'Clean Architecture & Business Logic',
-      },
-      description: {
-        ar: 'تصميم أنظمة تعتمد فصل المسؤوليات (Clean Architecture & SOLID) مع قواعد محاسبية ومخزنية صارمة قابلة للاختبار.',
-        en: 'Designing systems with clear separation of concerns (Clean Architecture & SOLID) and testable accounting and inventory rules.',
-      },
-      highlights: ['Clean Architecture', 'SOLID', 'Double-Entry', 'xUnit'],
-    },
-    {
       icon: 'layers',
       title: {
-        ar: 'تكامل كامل بين الطبقات',
-        en: 'End-to-End Layer Integration',
+        ar: 'تطبيقات الموبايل وواجهات API',
+        en: 'Flutter Mobile Apps & Unified APIs',
       },
       description: {
-        ar: 'ربط سلس بين واجهات الويب والموبايل وواجهات RESTful API الموثقة بـ OpenAPI/Swagger وقواعد بيانات SQL Server وMySQL.',
-        en: 'Seamless integration across web UIs, mobile apps, OpenAPI/Swagger-documented REST APIs, and SQL Server / MySQL databases.',
+        ar: 'تطوير تطبيقات موبايل بـ Flutter مرتبطة بواجهات RESTful API آمنة وموثّقة بـ OpenAPI/Swagger ومتصلة بنفس قاعدة البيانات.',
+        en: 'Developing Flutter mobile apps connected to secure, OpenAPI/Swagger-documented RESTful APIs sharing a unified backend and database.',
       },
-      highlights: ['ASP.NET Core', 'EF Core', 'SQL Server', 'Flutter'],
+      highlights: ['Flutter', 'RESTful API', 'JWT / RBAC', 'OpenAPI'],
     },
   ] satisfies ValuePillar[],
 };
@@ -335,8 +335,8 @@ export const SECTION_HEADERS = {
     eyebrow: { ar: 'تواصل معي', en: 'Get in Touch' } satisfies LocalizedText,
     title: { ar: 'لنناقش مشروعك أو الفرصة القادمة', en: "Let's Discuss Your Next Project or Role" } satisfies LocalizedText,
     subtitle: {
-      ar: 'متاح لفرص التوظيف في تطوير واجهات Angular وFull Stack أو لبناء الأنظمة المتكاملة.',
-      en: 'Open to Angular Frontend & Full Stack opportunities as well as custom enterprise system development.',
+      ar: 'هل لديك فرصة عمل Full Stack أو مشروع نظام متكامل؟ دعنا نتحدث.',
+      en: 'Have a Full Stack opportunity or an end-to-end system project? Let\'s talk.',
     } satisfies LocalizedText,
   },
 };
@@ -383,8 +383,8 @@ export const CONTACT_DATA = {
     submitting: { ar: 'جاري الإرسال...', en: 'Sending...' } satisfies LocalizedText,
   },
   inquiryTypes: [
-    { value: 'job' as ContactMessageType, label: { ar: 'فرصة وظيفية (Angular / Full Stack)', en: 'Job Opportunity (Angular / Full Stack)' } },
-    { value: 'freelance' as ContactMessageType, label: { ar: 'تطوير نظام أو واجهة (مشروع)', en: 'System / Frontend Project' } },
+    { value: 'job' as ContactMessageType, label: { ar: 'فرصة وظيفية (Full Stack)', en: 'Job Opportunity (Full Stack)' } },
+    { value: 'freelance' as ContactMessageType, label: { ar: 'تطوير نظام متكامل (مشروع)', en: 'End-to-End System Project' } },
     { value: 'consultation' as ContactMessageType, label: { ar: 'استشارة تقنية أو تعاون', en: 'Technical Consultation / Collaboration' } },
   ],
   validation: {
