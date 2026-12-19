@@ -19,7 +19,7 @@ export const SITE_CONFIG: SiteConfig = {
 
   // Replace with your real values before launch
   linkedinUrl: 'https://www.linkedin.com/in/mustafa-alsalhi-b00473409/',
-  email: '[EMAIL]',
+  email: 'mustafaalsalhi065@gmail.com',
   phone: '+967776780551',
   whatsappNumber: '967776780551',
   cvUrl: '/Mustafa_Mohammed_ATS_Resume1.pdf',
