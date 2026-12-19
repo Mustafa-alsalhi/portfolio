@@ -211,17 +211,13 @@ export const ABOUT_DATA = {
     en: 'Precision Frontend Engineering Backed by Full-Stack Depth',
   } satisfies LocalizedText,
   subtitle: {
-    ar: 'أجمع بين الدراسة الأكاديمية وبناء أنظمة إنتاجية واقعية تعالج تحديات الأعمال المعقدة.',
-    en: 'Bridging academic foundations with real-world production systems built for complex business workflows.',
+    ar: 'بناء واجهات Angular حديثة وأنظمة إنتاجية متكاملة تعالج تحديات الأعمال المعقدة.',
+    en: 'Building modern Angular frontends and production-grade systems for complex business workflows.',
   } satisfies LocalizedText,
   paragraphs: [
     {
-      ar: 'طالب بكالوريوس تقنية معلومات أجمع بين الأساس الأكاديمي المتين وبناء أنظمة إنتاجية حقيقية، بتخصص رئيسي في تطوير واجهات Angular الحديثة وتكامل كامل مع ASP.NET Core وقواعد البيانات وتطبيقات الموبايل بـ Flutter.',
-      en: 'An Information Technology undergraduate combining solid academic fundamentals with real-world production engineering, specializing in modern Angular frontends integrated with ASP.NET Core APIs, relational databases, and Flutter mobile apps.',
-    },
-    {
-      ar: 'خلال مشاريعي العملية طوّرت أنظمة تدعم محاسبة القيد المزدوج، تعدد المؤسسات (Multi-Tenancy)، تتبع الدُفعات والصلاحية وفق مبدأ FEFO، الصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية، مع التزام صارم بوضوح الكود وتجربة المستخدم.',
-      en: 'Across my projects I have engineered systems supporting double-entry accounting, multi-organization tenancy, FEFO batch & expiry tracking, granular role-based permissions, and geolocation-based delivery pricing, with strong focus on code clarity and UX.',
+      ar: 'مطور برمجيات متكامل (Full Stack) متخصص في بناء الواجهات الأمامية بـ Angular، مع خبرة عملية في تطوير أنظمة إنتاجية متكاملة باستخدام ASP.NET Core وقواعد البيانات العلائقية وتطبيقات Flutter، تشمل منطق أعمال معقداً مثل محاسبة القيد المزدوج، وتعدد المؤسسات، وتتبع الدُفعات (FEFO)، والصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية.',
+      en: 'Full Stack Software Developer specializing in Angular frontend engineering, with hands-on experience building production-grade systems using ASP.NET Core, relational databases, and Flutter—covering complex business logic including double-entry accounting, multi-tenancy, FEFO batch tracking, role-based access control, and geo-based delivery workflows.',
     },
   ] satisfies LocalizedText[],
   quickInfoTitle: {
