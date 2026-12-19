@@ -18,10 +18,10 @@ export const SITE_CONFIG: SiteConfig = {
   githubUrl: 'https://github.com/Mustafa-alsalhi',
 
   // Replace with your real values before launch
-  linkedinUrl: '[LINKEDIN_URL]',
+  linkedinUrl: 'https://www.linkedin.com/in/mustafa-alsalhi-b00473409/',
   email: '[EMAIL]',
-  phone: '[PHONE_NUMBER]',
-  whatsappNumber: '[WHATSAPP_INTERNATIONAL_NUMBER]', // e.g. '9677XXXXXXXX' (digits only, with country code)
+  phone: '+967776780551',
+  whatsappNumber: '967776780551',
   cvUrl: '/Mustafa_Mohammed_ATS_Resume1.pdf',
   siteUrl: '[SITE_DOMAIN]', // e.g. 'https://codemsa.dev'
 
