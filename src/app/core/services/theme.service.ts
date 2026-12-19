@@ -82,12 +82,6 @@ export class ThemeService {
       if (saved === 'dark' || saved === 'light') {
         return saved;
       }
-      if (
-        typeof window.matchMedia === 'function' &&
-        window.matchMedia('(prefers-color-scheme: light)').matches
-      ) {
-        return 'light';
-      }
     } catch {
       // Fallback to default dark theme
     }
