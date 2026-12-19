@@ -1,0 +1,432 @@
+import {
+  ContactMessageType,
+  HeroMetric,
+  LocalizedText,
+  NavItem,
+  QuickInfoItem,
+  ValuePillar,
+} from '../models/portfolio.models';
+
+export const SEO_DATA = {
+  title: {
+    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور واجهات Angular وFull Stack',
+    en: 'Mustafa Alsalhi | CodeMSA — Angular Frontend & Full Stack Developer',
+  } satisfies LocalizedText,
+  description: {
+    ar: 'الموقع الشخصي لمطور البرمجيات مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — متخصص في تطوير واجهات Angular الحديثة وأنظمة ERP ومحاسبة القيد المزدوج بـ ASP.NET Core وتطبيقات Flutter.',
+    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Angular Frontend specialist and Full Stack Developer building ASP.NET Core ERP, double-entry accounting, and Flutter applications.',
+  } satisfies LocalizedText,
+};
+
+export const NAV_ITEMS: readonly NavItem[] = [
+  { id: 'hero', label: { ar: 'الرئيسية', en: 'Home' } },
+  { id: 'about', label: { ar: 'عنّي', en: 'About' } },
+  { id: 'projects', label: { ar: 'المشاريع', en: 'Projects' } },
+  { id: 'skills', label: { ar: 'المهارات', en: 'Skills' } },
+  { id: 'services', label: { ar: 'الخدمات', en: 'Services' } },
+  { id: 'experience', label: { ar: 'الخبرات', en: 'Experience' } },
+  { id: 'education', label: { ar: 'التعليم', en: 'Education' } },
+  { id: 'contact', label: { ar: 'التواصل', en: 'Contact' } },
+];
+
+export const COMMON_UI = {
+  skipToContent: {
+    ar: 'تخطي إلى المحتوى الرئيسي',
+    en: 'Skip to main content',
+  } satisfies LocalizedText,
+  brandTagline: {
+    ar: 'هندسة واجهات Angular وأنظمة الأعمال',
+    en: 'Angular UI & Enterprise Systems',
+  } satisfies LocalizedText,
+  toggleLanguage: {
+    ar: 'التبديل إلى الإنجليزية',
+    en: 'Switch to Arabic',
+  } satisfies LocalizedText,
+  languageCode: {
+    ar: 'EN',
+    en: 'AR',
+  } satisfies LocalizedText,
+  toggleThemeToLight: {
+    ar: 'تفعيل الوضع الفاتح',
+    en: 'Switch to light mode',
+  } satisfies LocalizedText,
+  toggleThemeToDark: {
+    ar: 'تفعيل الوضع الداكن',
+    en: 'Switch to dark mode',
+  } satisfies LocalizedText,
+  openMenu: {
+    ar: 'فتح قائمة التنقل',
+    en: 'Open navigation menu',
+  } satisfies LocalizedText,
+  closeMenu: {
+    ar: 'إغلاق قائمة التنقل',
+    en: 'Close navigation menu',
+  } satisfies LocalizedText,
+  downloadCv: {
+    ar: 'السيرة الذاتية',
+    en: 'Resume / CV',
+  } satisfies LocalizedText,
+  cvUnavailable: {
+    ar: 'ملف السيرة الذاتية قيد التحديث حالياً',
+    en: 'CV file is being updated',
+  } satisfies LocalizedText,
+  backToTop: {
+    ar: 'العودة إلى الأعلى',
+    en: 'Back to top',
+  } satisfies LocalizedText,
+  githubLabel: {
+    ar: 'GitHub',
+    en: 'GitHub',
+  } satisfies LocalizedText,
+  linkedinLabel: {
+    ar: 'LinkedIn',
+    en: 'LinkedIn',
+  } satisfies LocalizedText,
+  liveDemoLabel: {
+    ar: 'معاينة حية',
+    en: 'Live Demo',
+  } satisfies LocalizedText,
+  viewDetails: {
+    ar: 'دراسة الحالة',
+    en: 'Case Study',
+  } satisfies LocalizedText,
+  closeModal: {
+    ar: 'إغلاق النافذة',
+    en: 'Close dialog',
+  } satisfies LocalizedText,
+  rightsReserved: {
+    ar: '© 2026 مصطفى محمد ياسين صالح — CodeMSA. جميع الحقوق محفوظة.',
+    en: '© 2026 Mustafa Mohammed Yaseen Saleh — CodeMSA. All rights reserved.',
+  } satisfies LocalizedText,
+  builtWith: {
+    ar: 'مبني بـ Angular 21 وSignals وTailwind CSS',
+    en: 'Built with Angular 21, Signals & Tailwind CSS',
+  } satisfies LocalizedText,
+};
+
+export const HERO_DATA = {
+  availabilityBadge: {
+    ar: 'متاح لفرص Angular Frontend & Full Stack ومشاريع تطوير الأنظمة (عن بُعد / حضورياً)',
+    en: 'Available for Angular Frontend & Full Stack roles and system projects (Remote / On-site)',
+  } satisfies LocalizedText,
+  greeting: {
+    ar: 'مرحباً، أنا',
+    en: "Hello, I'm",
+  } satisfies LocalizedText,
+  name: {
+    ar: 'مصطفى محمد ياسين صالح',
+    en: 'Mustafa Mohammed Yaseen Saleh',
+  } satisfies LocalizedText,
+  rolePrefix: {
+    ar: 'مطور برمجيات متكامل ومتخصص في واجهات',
+    en: 'Full Stack Developer specializing in',
+  } satisfies LocalizedText,
+  roleKeyword: 'Angular',
+  roleSuffix: {
+    ar: '(Angular, ASP.NET Core & Flutter)',
+    en: '(Angular, ASP.NET Core & Flutter)',
+  } satisfies LocalizedText,
+  valueStatement: {
+    ar: 'أبني واجهات Angular قابلة للتوسيع وأنظمة أعمال متكاملة تجمع بين تجربة المستخدم الدقيقة، المعمارية النظيفة، ومنطق المحاسبة والعمليات الإنتاجية.',
+    en: 'I engineer scalable Angular frontends and end-to-end business systems combining refined UX, Clean Architecture, and production-grade accounting and operations logic.',
+  } satisfies LocalizedText,
+  primaryCta: {
+    ar: 'استعرض المشاريع',
+    en: 'Explore Projects',
+  } satisfies LocalizedText,
+  secondaryCta: {
+    ar: 'تواصل معي',
+    en: 'Contact Me',
+  } satisfies LocalizedText,
+  archCardTitle: {
+    ar: 'البنية المعمارية المعتمدة',
+    en: 'Production Architecture Flow',
+  } satisfies LocalizedText,
+  archLayers: [
+    {
+      badge: 'UI',
+      title: 'Angular 21 + Signals',
+      subtitle: {
+        ar: 'واجهات RTL/LTR سريعة ومكونات Standalone',
+        en: 'Standalone components & responsive RTL/LTR UI',
+      } satisfies LocalizedText,
+    },
+    {
+      badge: 'API',
+      title: 'ASP.NET Core + Clean Arch',
+      subtitle: {
+        ar: 'منطق الأعمال، JWT، وصلاحيات متعددة الأدوار',
+        en: 'Business rules, JWT auth & multi-role RBAC',
+      } satisfies LocalizedText,
+    },
+    {
+      badge: 'DATA',
+      title: 'SQL Server + EF Core',
+      subtitle: {
+        ar: 'قيد مزدوج، تتبع FEFO، وتعدد المؤسسات',
+        en: 'Double-entry ledger, FEFO & multi-tenancy',
+      } satisfies LocalizedText,
+    },
+  ],
+  metrics: [
+    {
+      value: 4,
+      label: { ar: 'أنظمة ومنصات رئيسية', en: 'Core Systems & Platforms' },
+      description: {
+        ar: 'ERP، تجارة إلكترونية، وإدارة ضيافة',
+        en: 'ERP, multi-vendor commerce & hospitality',
+      },
+    },
+    {
+      displayValue: { ar: 'Angular', en: 'Angular' },
+      label: { ar: 'تخصص واجهات الويب', en: 'Web Frontend Specialty' },
+      description: {
+        ar: 'Angular 18/21, Signals & Material',
+        en: 'Angular 18/21, Signals & Material',
+      },
+    },
+    {
+      displayValue: { ar: 'SOLID', en: 'SOLID' },
+      label: { ar: 'منطق أعمال ومحاسبة', en: 'Business & Accounting Logic' },
+      description: {
+        ar: 'Clean Architecture & Double-Entry',
+        en: 'Clean Architecture & Double-Entry',
+      },
+    },
+    {
+      displayValue: { ar: 'RTL/LTR', en: 'RTL/LTR' },
+      label: { ar: 'واجهات ثنائية اللغة', en: 'Bilingual Engineering' },
+      description: {
+        ar: 'العربية والإنجليزية بتصميم منطقي',
+        en: 'Arabic & English logical layouts',
+      },
+    },
+  ] satisfies HeroMetric[],
+};
+
+export const ABOUT_DATA = {
+  eyebrow: { ar: 'نبذة عني', en: 'About Me' } satisfies LocalizedText,
+  title: {
+    ar: 'هندسة واجهات أمامية متقنة مدعومة بأساس برمجي متكامل',
+    en: 'Precision Frontend Engineering Backed by Full-Stack Depth',
+  } satisfies LocalizedText,
+  subtitle: {
+    ar: 'أجمع بين الدراسة الأكاديمية وبناء أنظمة إنتاجية واقعية تعالج تحديات الأعمال المعقدة.',
+    en: 'Bridging academic foundations with real-world production systems built for complex business workflows.',
+  } satisfies LocalizedText,
+  paragraphs: [
+    {
+      ar: 'طالب بكالوريوس تقنية معلومات أجمع بين الأساس الأكاديمي المتين وبناء أنظمة إنتاجية حقيقية، بتخصص رئيسي في تطوير واجهات Angular الحديثة وتكامل كامل مع ASP.NET Core وقواعد البيانات وتطبيقات الموبايل بـ Flutter.',
+      en: 'An Information Technology undergraduate combining solid academic fundamentals with real-world production engineering, specializing in modern Angular frontends integrated with ASP.NET Core APIs, relational databases, and Flutter mobile apps.',
+    },
+    {
+      ar: 'خلال مشاريعي العملية طوّرت أنظمة تدعم محاسبة القيد المزدوج، تعدد المؤسسات (Multi-Tenancy)، تتبع الدُفعات والصلاحية وفق مبدأ FEFO، الصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية، مع التزام صارم بوضوح الكود وتجربة المستخدم.',
+      en: 'Across my projects I have engineered systems supporting double-entry accounting, multi-organization tenancy, FEFO batch & expiry tracking, granular role-based permissions, and geolocation-based delivery pricing, with strong focus on code clarity and UX.',
+    },
+  ] satisfies LocalizedText[],
+  quickInfoTitle: {
+    ar: 'بيانات سريعة',
+    en: 'Quick Profile',
+  } satisfies LocalizedText,
+  quickInfo: [
+    {
+      label: { ar: 'الاسم الكامل', en: 'Full Name' },
+      value: { ar: 'مصطفى محمد ياسين صالح', en: 'Mustafa Mohammed Yaseen Saleh' },
+    },
+    {
+      label: { ar: 'اللقب المهني', en: 'Brand / Handle' },
+      value: { ar: 'Mustafa Alsalhi | CodeMSA', en: 'Mustafa Alsalhi | CodeMSA' },
+    },
+    {
+      label: { ar: 'الموقع', en: 'Location' },
+      value: { ar: 'اليمن', en: 'Yemen' },
+    },
+    {
+      label: { ar: 'التخصص الأساسي', en: 'Primary Focus' },
+      value: { ar: 'Angular Frontend & Full Stack', en: 'Angular Frontend & Full Stack' },
+    },
+    {
+      label: { ar: 'اللغات', en: 'Languages' },
+      value: { ar: 'العربية (الأم)، الإنجليزية (جيد جداً)', en: 'Arabic (Native), English (Very Good)' },
+    },
+    {
+      label: { ar: 'الحالة', en: 'Availability' },
+      value: { ar: 'متاح للعمل والمشاريع', en: 'Open to Opportunities' },
+    },
+  ] satisfies QuickInfoItem[],
+  pillars: [
+    {
+      icon: 'angular',
+      title: {
+        ar: 'واجهات Angular قابلة للتوسيع',
+        en: 'Scalable Angular Frontends',
+      },
+      description: {
+        ar: 'بناء تطبيقات Standalone عالية الأداء باستخدام Signals، Reactive Forms، وإدارة حالة نظيفة تدعم RTL/LTR بسلاسة.',
+        en: 'Building high-performance Standalone apps using Signals, Reactive Forms, and clean state management with seamless RTL/LTR support.',
+      },
+      highlights: ['Angular 18/21', 'Signals', 'Strict TypeScript', 'Tailwind CSS'],
+    },
+    {
+      icon: 'architecture',
+      title: {
+        ar: 'معمارية نظيفة ومنطق أعمال دقيق',
+        en: 'Clean Architecture & Business Logic',
+      },
+      description: {
+        ar: 'تصميم أنظمة تعتمد فصل المسؤوليات (Clean Architecture & SOLID) مع قواعد محاسبية ومخزنية صارمة قابلة للاختبار.',
+        en: 'Designing systems with clear separation of concerns (Clean Architecture & SOLID) and testable accounting and inventory rules.',
+      },
+      highlights: ['Clean Architecture', 'SOLID', 'Double-Entry', 'xUnit'],
+    },
+    {
+      icon: 'layers',
+      title: {
+        ar: 'تكامل كامل بين الطبقات',
+        en: 'End-to-End Layer Integration',
+      },
+      description: {
+        ar: 'ربط سلس بين واجهات الويب والموبايل وواجهات RESTful API الموثقة بـ OpenAPI/Swagger وقواعد بيانات SQL Server وMySQL.',
+        en: 'Seamless integration across web UIs, mobile apps, OpenAPI/Swagger-documented REST APIs, and SQL Server / MySQL databases.',
+      },
+      highlights: ['ASP.NET Core', 'EF Core', 'SQL Server', 'Flutter'],
+    },
+  ] satisfies ValuePillar[],
+};
+
+export const SECTION_HEADERS = {
+  projects: {
+    eyebrow: { ar: 'أبرز الأعمال', en: 'Featured Work' } satisfies LocalizedText,
+    title: { ar: 'مشاريع وأنظمة إنتاجية', en: 'Production Systems & Platforms' } satisfies LocalizedText,
+    subtitle: {
+      ar: 'مجموعة من الأنظمة المتكاملة التي طورتها بـ Angular وASP.NET Core لحل مشكلات أعمال حقيقية.',
+      en: 'A selection of full-scale systems built with Angular and ASP.NET Core to solve real business operations.',
+    } satisfies LocalizedText,
+  },
+  skills: {
+    eyebrow: { ar: 'المهارات التقنية', en: 'Technical Stack' } satisfies LocalizedText,
+    title: { ar: 'الأدوات والتقنيات المعتمدة', en: 'Technologies & Engineering Stack' } satisfies LocalizedText,
+    subtitle: {
+      ar: 'تخصص أساسي في واجهات Angular مدعوم بخبرة عملية في الواجهات الخلفية وقواعد البيانات والنشر.',
+      en: 'Core specialization in Angular frontends backed by hands-on backend, database, and deployment expertise.',
+    } satisfies LocalizedText,
+  },
+  services: {
+    eyebrow: { ar: 'خدمات CodeMSA', en: 'CodeMSA Services' } satisfies LocalizedText,
+    title: { ar: 'كيف أساعد فريقك أو مشروعك؟', en: 'How I Can Help Your Team' } satisfies LocalizedText,
+    subtitle: {
+      ar: 'حلول برمجية عملية مصممة للوضوح، القابلية للتوسع، وسهولة الصيانة.',
+      en: 'Practical engineering solutions designed for clarity, scalability, and long-term maintainability.',
+    } satisfies LocalizedText,
+  },
+  experience: {
+    eyebrow: { ar: 'الخبرات والعمل الميداني', en: 'Experience & Volunteering' } satisfies LocalizedText,
+    title: { ar: 'التنسيق الميداني والعمل التطوعي', en: 'Operations & Field Coordination' } satisfies LocalizedText,
+    subtitle: {
+      ar: 'خبرات عملية عززت مهارات التنظيم، التواصل، والعمل الجماعي تحت الضغط.',
+      en: 'Hands-on experience strengthening organization, stakeholder communication, and teamwork.',
+    } satisfies LocalizedText,
+  },
+  education: {
+    eyebrow: { ar: 'المسار الأكاديمي والمهني', en: 'Education & Credentials' } satisfies LocalizedText,
+    title: { ar: 'التعليم والشهادات المعتمدة', en: 'Academic Background & Certifications' } satisfies LocalizedText,
+    subtitle: {
+      ar: 'تعلم مستمر يجمع بين الدراسة الجامعية والشهادات التقنية والمهارات الإدارية.',
+      en: 'Continuous learning spanning university studies, technical certifications, and professional skills.',
+    } satisfies LocalizedText,
+  },
+  contact: {
+    eyebrow: { ar: 'تواصل معي', en: 'Get in Touch' } satisfies LocalizedText,
+    title: { ar: 'لنناقش مشروعك أو الفرصة القادمة', en: "Let's Discuss Your Next Project or Role" } satisfies LocalizedText,
+    subtitle: {
+      ar: 'متاح لفرص التوظيف في تطوير واجهات Angular وFull Stack أو لبناء الأنظمة المتكاملة.',
+      en: 'Open to Angular Frontend & Full Stack opportunities as well as custom enterprise system development.',
+    } satisfies LocalizedText,
+  },
+};
+
+export const PROJECT_MODAL_LABELS = {
+  objective: { ar: 'هدف النظام', en: 'System Objective' } satisfies LocalizedText,
+  angularRole: { ar: 'دور Angular والواجهة الأمامية', en: 'Angular & Frontend Architecture' } satisfies LocalizedText,
+  features: { ar: 'المميزات والقدرات الأساسية', en: 'Key Capabilities & Features' } satisfies LocalizedText,
+  techStack: { ar: 'التقنيات المستخدمة', en: 'Technology Stack' } satisfies LocalizedText,
+  screenshots: { ar: 'معاينة الشاشات', en: 'Interface Preview' } satisfies LocalizedText,
+  noLiveDemo: {
+    ar: 'المعاينة الحية غير مرفوعة حالياً — يمكنك استعراض الكود المصدري على GitHub.',
+    en: 'Live demo is not hosted publicly yet — explore the source code on GitHub.',
+  } satisfies LocalizedText,
+};
+
+export const CONTACT_DATA = {
+  directTitle: { ar: 'قنوات التواصل المباشر', en: 'Direct Channels' } satisfies LocalizedText,
+  directSubtitle: {
+    ar: 'اختر الطريقة الأنسب للتواصل السريع أو أرسل رسالتك عبر النموذج.',
+    en: 'Choose the fastest channel to reach out directly or send a message using the form.',
+  } satisfies LocalizedText,
+  copyEmail: { ar: 'نسخ البريد الإلكتروني', en: 'Copy Email' } satisfies LocalizedText,
+  emailCopied: { ar: 'تم نسخ البريد الإلكتروني بنجاح', en: 'Email copied to clipboard' } satisfies LocalizedText,
+  emailUnavailable: {
+    ar: 'البريد الإلكتروني غير مهيأ بعد في الإعدادات',
+    en: 'Email is not configured in site settings yet',
+  } satisfies LocalizedText,
+  whatsappCta: { ar: 'مراسلة عبر واتساب', en: 'Message on WhatsApp' } satisfies LocalizedText,
+  mailtoCta: { ar: 'فتح تطبيق البريد', en: 'Open Mail App' } satisfies LocalizedText,
+  githubCta: { ar: 'زيارة حساب GitHub', en: 'Visit GitHub Profile' } satisfies LocalizedText,
+  form: {
+    nameLabel: { ar: 'الاسم الكامل', en: 'Full Name' } satisfies LocalizedText,
+    namePlaceholder: { ar: 'مثال: أحمد علي', en: 'e.g. Alex Morgan' } satisfies LocalizedText,
+    emailLabel: { ar: 'البريد الإلكتروني', en: 'Email Address' } satisfies LocalizedText,
+    emailPlaceholder: { ar: 'name@company.com', en: 'name@company.com' } satisfies LocalizedText,
+    typeLabel: { ar: 'نوع الطلب', en: 'Inquiry Type' } satisfies LocalizedText,
+    messageLabel: { ar: 'تفاصيل الرسالة', en: 'Message Details' } satisfies LocalizedText,
+    messagePlaceholder: {
+      ar: 'اكتب نبذة مختصرة عن الفرصة الوظيفية أو متطلبات المشروع...',
+      en: 'Share a brief overview of the role, project scope, or timeline...',
+    } satisfies LocalizedText,
+    submit: { ar: 'إرسال الرسالة', en: 'Send Message' } satisfies LocalizedText,
+    submitting: { ar: 'جاري الإرسال...', en: 'Sending...' } satisfies LocalizedText,
+  },
+  inquiryTypes: [
+    { value: 'job' as ContactMessageType, label: { ar: 'فرصة وظيفية (Angular / Full Stack)', en: 'Job Opportunity (Angular / Full Stack)' } },
+    { value: 'freelance' as ContactMessageType, label: { ar: 'تطوير نظام أو واجهة (مشروع)', en: 'System / Frontend Project' } },
+    { value: 'consultation' as ContactMessageType, label: { ar: 'استشارة تقنية أو تعاون', en: 'Technical Consultation / Collaboration' } },
+  ],
+  validation: {
+    nameRequired: { ar: 'يرجى إدخال الاسم.', en: 'Please enter your name.' } satisfies LocalizedText,
+    nameMin: { ar: 'الاسم يجب أن يكون حرفين على الأقل.', en: 'Name must be at least 2 characters.' } satisfies LocalizedText,
+    emailRequired: { ar: 'يرجى إدخال البريد الإلكتروني.', en: 'Please enter your email address.' } satisfies LocalizedText,
+    emailInvalid: { ar: 'صيغة البريد الإلكتروني غير صحيحة.', en: 'Please enter a valid email address.' } satisfies LocalizedText,
+    messageRequired: { ar: 'يرجى كتابة تفاصيل الرسالة.', en: 'Please write your message.' } satisfies LocalizedText,
+    messageMin: { ar: 'الرسالة قصيرة جداً (15 حرفاً على الأقل).', en: 'Message is too short (minimum 15 characters).' } satisfies LocalizedText,
+  },
+  feedback: {
+    sentSuccess: {
+      ar: 'تم استلام رسالتك بنجاح! سأتواصل معك في أقرب وقت.',
+      en: 'Your message has been sent successfully! I will get back to you soon.',
+    } satisfies LocalizedText,
+    fallbackNotice: {
+      ar: 'نقطة الإرسال المباشر غير مفعّلة في الإعدادات بعد — استخدم زر البريد أو واتساب الجاهز أدناه لإرسال رسالتك المنسّقة فوراً.',
+      en: 'Direct form endpoint is not configured yet — use the pre-filled Email or WhatsApp button below to send your message immediately.',
+    } satisfies LocalizedText,
+    sentError: {
+      ar: 'تعذر الإرسال عبر الخادم حالياً. يمكنك استخدام البريد أو واتساب مباشرة.',
+      en: 'Could not reach the mail server right now. Please use direct email or WhatsApp.',
+    } satisfies LocalizedText,
+  },
+};
+
+export const NOT_FOUND_DATA = {
+  code: '404',
+  title: {
+    ar: 'الصفحة غير موجودة',
+    en: 'Page Not Found',
+  } satisfies LocalizedText,
+  description: {
+    ar: 'عذراً، الرابط الذي تحاول الوصول إليه غير متاح أو تم نقله. يمكنك العودة إلى الصفحة الرئيسية لاستعراض المشاريع والمهارات.',
+    en: 'Sorry, the page you are looking for does not exist or has been moved. Return to the home page to explore projects and skills.',
+  } satisfies LocalizedText,
+  backHome: {
+    ar: 'العودة للرئيسية',
+    en: 'Back to Home',
+  } satisfies LocalizedText,
+};

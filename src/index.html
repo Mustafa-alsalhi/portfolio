@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <title>مصطفى محمد ياسين صالح | CodeMSA — مطور واجهات Angular وFull Stack</title>
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="الموقع الشخصي لمطور البرمجيات مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — متخصص في تطوير واجهات Angular الحديثة وأنظمة ERP ومحاسبة القيد المزدوج بـ ASP.NET Core وتطبيقات Flutter." />
+  <meta name="theme-color" content="#0B1120" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mustafa Alsalhi | CodeMSA — Angular Frontend & Full Stack Developer" />
+  <meta property="og:description" content="Enterprise Angular 21 UI engineering, ASP.NET Core Clean Architecture ERP & double-entry accounting systems, and Flutter mobile apps." />
+  <meta property="og:locale" content="ar_YE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:url" content="https://[SITE_DOMAIN]" />
+  <meta property="og:image" content="https://[SITE_DOMAIN]/og-cover.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mustafa Alsalhi | CodeMSA — Angular & Full Stack Developer" />
+  <meta name="twitter:description" content="Enterprise Angular 21 UI engineering, ASP.NET Core ERP systems, and Flutter mobile applications." />
+  <meta name="twitter:image" content="https://[SITE_DOMAIN]/og-cover.png" />
+
+  <!-- Zero-FOUC Theme & Language Bootstrap -->
+  <script>
+    (function () {
+      try {
+        var root = document.documentElement;
+        var savedTheme = localStorage.getItem('codemsa_theme');
+        var theme =
+          savedTheme === 'light' || savedTheme === 'dark'
+            ? savedTheme
+            : window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches
+              ? 'light'
+              : 'dark';
+        if (theme === 'dark') {
+          root.classList.add('dark');
+        } else {
+          root.classList.remove('dark');
+        }
+        var themeMeta = document.querySelector('meta[name="theme-color"]');
+        if (themeMeta) {
+          themeMeta.setAttribute('content', theme === 'dark' ? '#0B1120' : '#F8FAFC');
+        }
+        var savedLang = localStorage.getItem('codemsa_lang');
+        var lang = savedLang === 'en' || savedLang === 'ar' ? savedLang : 'ar';
+        root.setAttribute('lang', lang);
+        root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+        document.documentElement.setAttribute('lang', 'ar');
+        document.documentElement.setAttribute('dir', 'rtl');
+      }
+    })();
+  </script>
+
+  <!-- Fonts: IBM Plex Sans Arabic, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mustafa Mohammed Yaseen Saleh",
+      "alternateName": ["Mustafa Alsalhi", "مصطفى محمد ياسين صالح", "CodeMSA"],
+      "jobTitle": "Full Stack Software Developer (Angular, ASP.NET Core & Flutter)",
+      "url": "https://[SITE_DOMAIN]",
+      "sameAs": [
+        "https://github.com/Mustafa-alsalhi"
+      ],
+      "knowsAbout": [
+        "Angular",
+        "TypeScript",
+        "ASP.NET Core",
+        "Clean Architecture",
+        "ERP Systems",
+        "Double-Entry Accounting",
+        "SQL Server",
+        "Flutter",
+        "Tailwind CSS"
+      ]
+    }
+  </script>
+</head>
+<body class="bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased selection:bg-[var(--accent)]/25 selection:text-[var(--text-primary)]">
+  <app-root></app-root>
+</body>
+</html>
