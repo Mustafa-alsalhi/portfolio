@@ -36,14 +36,14 @@ import { LanguageService } from '../../../../core/services/language.service';
           <div class="lg:col-span-7">
             <!-- Availability Badge -->
             <div
-              class="hero-stagger inline-flex max-w-full items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-400 sm:text-sm"
+              class="hero-stagger inline-flex max-w-full items-start gap-2 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-medium leading-snug text-emerald-400 sm:items-center sm:rounded-full sm:py-1.5 sm:text-sm"
               style="--stagger-delay: 40ms"
             >
-              <span class="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+              <span class="relative mt-1 flex h-2 w-2 shrink-0 sm:mt-0" aria-hidden="true">
                 <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
                 <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
               </span>
-              <span class="truncate">{{ lang.t(hero.availabilityBadge) }}</span>
+              <span class="text-start">{{ lang.t(hero.availabilityBadge) }}</span>
             </div>
 
             <p
@@ -81,13 +81,13 @@ import { LanguageService } from '../../../../core/services/language.service';
 
             <!-- CTA Actions -->
             <div
-              class="hero-stagger mt-8 flex flex-wrap items-center gap-3"
+              class="hero-stagger mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center"
               style="--stagger-delay: 390ms"
             >
               <a
                 href="#projects"
                 (click)="scrollTo($event, 'projects')"
-                class="inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-slate-950 shadow-sm transition hover:opacity-90 focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-slate-950 shadow-sm transition hover:opacity-90 focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
                 <span>{{ lang.t(hero.primaryCta) }}</span>
                 <svg
@@ -108,7 +108,7 @@ import { LanguageService } from '../../../../core/services/language.service';
               <a
                 href="#contact"
                 (click)="scrollTo($event, 'contact')"
-                class="inline-flex items-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
                 <span>{{ lang.t(hero.secondaryCta) }}</span>
               </a>
@@ -117,7 +117,7 @@ import { LanguageService } from '../../../../core/services/language.service';
                 [href]="siteConfig.githubUrl"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]/70 px-4 py-3 text-sm font-medium text-[var(--text-secondary)] transition hover:border-[var(--accent)] hover:text-[var(--text-primary)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]/70 px-4 py-3 text-sm font-medium text-[var(--text-secondary)] transition hover:border-[var(--accent)] hover:text-[var(--text-primary)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               >
                 <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path

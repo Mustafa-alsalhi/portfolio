@@ -40,27 +40,27 @@ import { ToastService } from '../../../core/services/toast.service';
       ></div>
 
       <nav
-        class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8"
+        class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-6 lg:px-8"
         [attr.aria-label]="lang.t(labels.brandTagline)"
       >
         <!-- Brand -->
         <a
           href="#hero"
           (click)="navigateTo($event, 'hero')"
-          class="group flex items-center gap-2.5 rounded-xl px-1.5 py-1 text-start focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+          class="group flex min-w-0 items-center gap-2 rounded-xl px-1 py-1 text-start sm:gap-2.5 sm:px-1.5 focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
         >
           <span
-            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[var(--accent)]/30 bg-[var(--accent-soft)] font-mono text-xs font-bold text-[var(--accent)] transition-transform duration-200 group-hover:scale-105"
+            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-[var(--accent)]/30 bg-[var(--accent-soft)] font-mono text-[11px] font-bold text-[var(--accent)] transition-transform duration-200 group-hover:scale-105 sm:h-9 sm:w-9 sm:text-xs"
             aria-hidden="true"
           >
             &lt;/&gt;
           </span>
-          <span class="flex flex-col leading-tight">
-            <span class="text-sm font-bold tracking-tight text-[var(--text-primary)] sm:text-base">
+          <span class="flex min-w-0 flex-col leading-tight">
+            <span class="truncate text-xs font-bold tracking-tight text-[var(--text-primary)] sm:text-base">
               {{ siteConfig.displayName }}
               <span class="font-mono text-[var(--accent)]">| {{ siteConfig.brandName }}</span>
             </span>
-            <span class="hidden text-[11px] text-[var(--text-muted)] sm:inline">
+            <span class="hidden truncate text-[11px] text-[var(--text-muted)] sm:inline">
               {{ lang.t(labels.brandTagline) }}
             </span>
           </span>
@@ -88,7 +88,7 @@ import { ToastService } from '../../../core/services/toast.service';
         </ul>
 
         <!-- Action Controls -->
-        <div class="flex items-center gap-2">
+        <div class="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <!-- Language Toggle -->
           <button
             type="button"

@@ -45,7 +45,7 @@ import { SectionHeaderComponent } from '../../../../shared/components/section-he
                   [href]="siteConfig.githubUrl"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="flex items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                  class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 >
                   <span>{{ lang.t(contact.githubCta) }}</span>
                   <span class="font-mono text-xs text-[var(--text-muted)]">Mustafa-alsalhi</span>
@@ -55,10 +55,10 @@ import { SectionHeaderComponent } from '../../../../shared/components/section-he
                   <button
                     type="button"
                     (click)="copyEmail()"
-                    class="flex w-full items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                    class="flex w-full flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3 text-start text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
                   >
                     <span>{{ lang.t(contact.copyEmail) }}</span>
-                    <span class="font-mono text-xs text-[var(--text-muted)]">{{ siteConfig.email }}</span>
+                    <span class="break-all font-mono text-xs text-[var(--text-muted)]">{{ siteConfig.email }}</span>
                   </button>
                 }
 
@@ -67,7 +67,7 @@ import { SectionHeaderComponent } from '../../../../shared/components/section-he
                     [href]="waUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="flex items-center justify-between rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm font-semibold text-emerald-400 transition hover:bg-emerald-500/15"
+                    class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm font-semibold text-emerald-400 transition hover:bg-emerald-500/15"
                   >
                     <span>{{ lang.t(contact.whatsappCta) }}</span>
                     <span class="font-mono text-xs">WhatsApp</span>
@@ -79,7 +79,7 @@ import { SectionHeaderComponent } from '../../../../shared/components/section-he
                     [href]="siteConfig.linkedinUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="flex items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                    class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
                   >
                     <span>LinkedIn</span>
                     <span class="font-mono text-xs text-[var(--text-muted)]">Profile</span>
@@ -229,7 +229,7 @@ import { SectionHeaderComponent } from '../../../../shared/components/section-he
                 <button
                   type="submit"
                   [disabled]="submitStatus() === 'submitting'"
-                  class="inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-slate-950 transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60 focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+                  class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-slate-950 transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
                 >
                   @if (submitStatus() === 'submitting') {
                     <span>{{ lang.t(contact.form.submitting) }}</span>

@@ -33,7 +33,7 @@ import { RevealOnScrollDirective } from '../../../../shared/directives/reveal-on
         <div
           role="tablist"
           [attr.aria-label]="lang.t(headers.title)"
-          class="mb-8 inline-flex max-w-full flex-wrap gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-1.5"
+          class="mb-8 flex w-full flex-wrap gap-1.5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-1.5 sm:inline-flex sm:w-auto sm:gap-2"
         >
           @for (tab of tabs; track tab.id; let idx = $index) {
             <button
@@ -45,7 +45,7 @@ import { RevealOnScrollDirective } from '../../../../shared/directives/reveal-on
               [tabindex]="activeTab() === tab.id ? 0 : -1"
               (click)="selectTab(tab.id)"
               (keydown)="onTabKeyDown($event, idx)"
-              class="rounded-xl px-4 py-2.5 text-xs font-semibold transition sm:text-sm focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+              class="flex-1 rounded-xl px-3 py-2.5 text-center text-xs font-semibold transition sm:flex-initial sm:px-4 sm:text-sm focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
               [class]="
                 activeTab() === tab.id
                   ? 'bg-[var(--accent)] text-slate-950 shadow-sm'
