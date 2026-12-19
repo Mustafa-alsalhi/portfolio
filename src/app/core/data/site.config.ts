@@ -23,7 +23,7 @@ export const SITE_CONFIG: SiteConfig = {
   phone: '+967776780551',
   whatsappNumber: '967776780551',
   cvUrl: '/Mustafa_Mohammed_ATS_Resume1.pdf',
-  siteUrl: '[SITE_DOMAIN]', // e.g. 'https://codemsa.dev'
+  siteUrl: 'https://portfolio-847u.onrender.com',
 
   /**
    * Optional JSON POST endpoint (Formspree, Web3Forms, or custom ASP.NET Core API).
