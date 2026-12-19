@@ -22,7 +22,7 @@ export const SITE_CONFIG: SiteConfig = {
   email: '[EMAIL]',
   phone: '[PHONE_NUMBER]',
   whatsappNumber: '[WHATSAPP_INTERNATIONAL_NUMBER]', // e.g. '9677XXXXXXXX' (digits only, with country code)
-  cvUrl: '[CV_PDF_PATH_OR_URL]', // e.g. '/cv/Mustafa-Alsalhi-CV.pdf'
+  cvUrl: '/Mustafa_Mohammed_ATS_Resume1.pdf',
   siteUrl: '[SITE_DOMAIN]', // e.g. 'https://codemsa.dev'
 
   /**
