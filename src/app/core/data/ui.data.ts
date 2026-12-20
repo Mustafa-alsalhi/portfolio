@@ -99,8 +99,8 @@ export const COMMON_UI = {
     en: '© 2026 Mustafa Mohammed Yaseen Saleh — CodeMSA. All rights reserved.',
   } satisfies LocalizedText,
   builtWith: {
-    ar: 'مبني بـ Angular 21 وSignals وTailwind CSS',
-    en: 'Built with Angular 21, Signals & Tailwind CSS',
+    ar: 'مبني بـ React 18 وTypeScript وTailwind CSS',
+    en: 'Built with React 18, TypeScript & Tailwind CSS',
   } satisfies LocalizedText,
 };
 
