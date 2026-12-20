@@ -17,22 +17,23 @@ export const SKILLS_DATA: readonly SkillCategory[] = [
       en: 'Frontend & Mobile Engineering',
     },
     subtitle: {
-      ar: 'تخصص أساسي في Angular لبناء واجهات ويب قابلة للتوسيع وتطبيقات Flutter',
-      en: 'Primary Angular web specialization alongside cross-platform Flutter mobile UI',
+      ar: 'تخصص أساسي في React لبناء واجهات ويب قابلة للتوسيع وتطبيقات Flutter',
+      en: 'Primary React web specialization alongside cross-platform Flutter mobile UI',
     },
     skills: [
       {
-        name: 'Angular (18 / 21)',
+        name: 'React 18',
         featured: true,
         note: { ar: 'التخصص الأساسي للويب', en: 'Primary Web Framework' },
       },
       {
-        name: 'Angular Material',
+        name: 'Redux Toolkit & React Query',
         featured: true,
-        note: { ar: 'مكونات المؤسسات', en: 'Enterprise UI' },
+        note: { ar: 'إدارة الحالة والبيانات', en: 'State & Server Cache' },
       },
       { name: 'TypeScript', featured: true },
       { name: 'Tailwind CSS', featured: true },
+      { name: 'Vite & React Router' },
       { name: 'Bootstrap' },
       { name: 'HTML5' },
       { name: 'CSS3' },
@@ -40,9 +41,10 @@ export const SKILLS_DATA: readonly SkillCategory[] = [
       { name: 'Responsive Web Design' },
       { name: 'Flutter' },
       {
-        name: 'React',
-        note: { ar: 'معرفة مساندة', en: 'Supporting Knowledge' },
+        name: 'Angular (18 / 21)',
+        note: { ar: 'خبرة عملية مساندة', en: 'Supporting Experience' },
       },
+      { name: 'Angular Material' },
     ],
   },
   {

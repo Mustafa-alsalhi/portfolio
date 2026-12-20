@@ -295,16 +295,16 @@ export const SECTION_HEADERS = {
     eyebrow: { ar: 'أبرز الأعمال', en: 'Featured Work' } satisfies LocalizedText,
     title: { ar: 'مشاريع وأنظمة إنتاجية', en: 'Production Systems & Platforms' } satisfies LocalizedText,
     subtitle: {
-      ar: 'مجموعة من الأنظمة المتكاملة التي طورتها بـ Angular وASP.NET Core لحل مشكلات أعمال حقيقية.',
-      en: 'A selection of full-scale systems built with Angular and ASP.NET Core to solve real business operations.',
+      ar: 'مجموعة من الأنظمة المتكاملة التي طورتها بـ React وASP.NET Core وLaravel وAngular لحل مشكلات أعمال حقيقية.',
+      en: 'A selection of full-scale systems built with React, ASP.NET Core, Laravel, and Angular to solve real business operations.',
     } satisfies LocalizedText,
   },
   skills: {
     eyebrow: { ar: 'المهارات التقنية', en: 'Technical Stack' } satisfies LocalizedText,
     title: { ar: 'الأدوات والتقنيات المعتمدة', en: 'Technologies & Engineering Stack' } satisfies LocalizedText,
     subtitle: {
-      ar: 'تخصص أساسي في واجهات Angular مدعوم بخبرة عملية في الواجهات الخلفية وقواعد البيانات والنشر.',
-      en: 'Core specialization in Angular frontends backed by hands-on backend, database, and deployment expertise.',
+      ar: 'تخصص أساسي في واجهات React مدعوم بخبرة عملية في ASP.NET Core وLaravel وقواعد البيانات والنشر.',
+      en: 'Core specialization in React frontends backed by hands-on ASP.NET Core, Laravel, database, and deployment expertise.',
     } satisfies LocalizedText,
   },
   services: {
