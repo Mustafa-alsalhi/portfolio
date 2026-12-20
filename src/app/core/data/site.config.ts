@@ -22,7 +22,7 @@ export const SITE_CONFIG: SiteConfig = {
   email: 'mustafaalsalhi065@gmail.com',
   phone: '+967776780551',
   whatsappNumber: '967776780551',
-  cvUrl: '/Mustafa_Mohammed_ATS_Resume1.pdf',
+  cvUrl: '/Mustafa_Mohammed_ATS_Resume_DotNet.pdf',
   siteUrl: 'https://portfolio-847u.onrender.com',
 
   /**
