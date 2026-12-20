@@ -130,9 +130,10 @@ export class AboutComponent {
   protected readonly lang = inject(LanguageService);
   protected readonly about = ABOUT_DATA;
   protected readonly coreStack = [
+    'React',
+    'ASP.NET Core',
     'Angular 18 / 21',
     'TypeScript',
-    'ASP.NET Core',
     'Clean Architecture',
     'SQL Server',
     'Flutter',

@@ -13,12 +13,12 @@ interface SeoMetadata {
 
 const DEFAULT_SEO: SeoMetadata = {
   title: {
-    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور برمجيات متكامل (Full Stack Software Developer)',
-    en: 'Mustafa Alsalhi | CodeMSA — Full Stack Software Developer',
+    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور برمجيات متكامل | Full Stack React & .NET Developer',
+    en: 'Mustafa Alsalhi | CodeMSA — Full Stack React & .NET Developer',
   },
   description: {
-    ar: 'الموقع الشخصي لمطور البرمجيات المتكامل مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — تطوير أنظمة مؤسسية متكاملة ومنصات ERP وتطبيقات ويب وموبايل باستخدام ASP.NET Core وAngular وFlutter.',
-    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Full Stack Software Developer building end-to-end enterprise systems, ERP platforms, and web & mobile apps with ASP.NET Core, Angular, and Flutter.',
+    ar: 'الموقع الشخصي لمطور البرمجيات المتكامل مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — Full Stack React & .NET Developer لبناء أنظمة إنتاجية متكاملة بـ ASP.NET Core وReact وAngular وFlutter وSQL Server.',
+    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Full Stack React & .NET Developer building end-to-end production systems with ASP.NET Core, React, Angular, Flutter, and SQL Server.',
   },
   ogLocale: {
     ar: 'ar_YE',

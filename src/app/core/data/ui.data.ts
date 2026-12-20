@@ -9,12 +9,12 @@ import {
 
 export const SEO_DATA = {
   title: {
-    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور برمجيات متكامل (Full Stack Software Developer)',
-    en: 'Mustafa Alsalhi | CodeMSA — Full Stack Software Developer',
+    ar: 'مصطفى محمد ياسين صالح | CodeMSA — مطور برمجيات متكامل | Full Stack React & .NET Developer',
+    en: 'Mustafa Alsalhi | CodeMSA — Full Stack React & .NET Developer',
   } satisfies LocalizedText,
   description: {
-    ar: 'الموقع الشخصي لمطور البرمجيات المتكامل مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — تطوير أنظمة مؤسسية متكاملة ومنصات ERP وتطبيقات ويب وموبايل باستخدام ASP.NET Core وAngular وFlutter.',
-    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Full Stack Software Developer building end-to-end enterprise systems, ERP platforms, and web & mobile apps with ASP.NET Core, Angular, and Flutter.',
+    ar: 'الموقع الشخصي لمطور البرمجيات المتكامل مصطفى محمد ياسين صالح (Mustafa Alsalhi | CodeMSA) — Full Stack React & .NET Developer لبناء أنظمة إنتاجية متكاملة بـ ASP.NET Core وReact وAngular وFlutter وSQL Server.',
+    en: 'Portfolio of Mustafa Mohammed Yaseen Saleh (Mustafa Alsalhi | CodeMSA) — Full Stack React & .NET Developer building end-to-end production systems with ASP.NET Core, React, Angular, Flutter, and SQL Server.',
   } satisfies LocalizedText,
 };
 
@@ -35,8 +35,8 @@ export const COMMON_UI = {
     en: 'Skip to main content',
   } satisfies LocalizedText,
   brandTagline: {
-    ar: 'مهندس برمجيات متكامل وأنظمة أعمال',
-    en: 'Full Stack Engineer & Enterprise Systems',
+    ar: 'مهندس برمجيات متكامل — React & .NET',
+    en: 'Full Stack React & .NET Developer',
   } satisfies LocalizedText,
   toggleLanguage: {
     ar: 'التبديل إلى الإنجليزية',
@@ -106,8 +106,8 @@ export const COMMON_UI = {
 
 export const HERO_DATA = {
   availabilityBadge: {
-    ar: 'متاح لفرص عمل Full Stack ومشاريع تطوير الأنظمة (عن بُعد / حضورياً)',
-    en: 'Available for Full Stack roles & enterprise system projects (Remote / On-site)',
+    ar: 'متاح لفرص عمل Full Stack (React & .NET) ومشاريع تطوير الأنظمة (عن بُعد / حضورياً)',
+    en: 'Available for Full Stack React & .NET roles & enterprise system projects (Remote / On-site)',
   } satisfies LocalizedText,
   greeting: {
     ar: 'مرحباً، أنا',
@@ -121,10 +121,10 @@ export const HERO_DATA = {
     ar: 'مطور برمجيات متكامل |',
     en: '',
   } satisfies LocalizedText,
-  roleKeyword: 'Full Stack Software Developer',
+  roleKeyword: 'Full Stack React & .NET Developer',
   roleSuffix: {
-    ar: 'Web, Mobile & Enterprise APIs — ASP.NET Core · Angular · Flutter · SQL Server',
-    en: 'Web, Mobile & Enterprise APIs — ASP.NET Core · Angular · Flutter · SQL Server',
+    ar: 'Web, Mobile & Enterprise APIs — React · ASP.NET Core · Flutter · SQL Server',
+    en: 'Web, Mobile & Enterprise APIs — React · ASP.NET Core · Flutter · SQL Server',
   } satisfies LocalizedText,
   valueStatement: {
     ar: 'أبني أنظمة مؤسسية متكاملة، ومنصات ERP ومحاسبة قيد مزدوج، وتطبيقات ويب وموبايل مرتبطة بواجهات API آمنة وفق Clean Architecture — من تحليل متطلبات العمل وحتى النشر السحابي.',
@@ -181,8 +181,8 @@ export const HERO_DATA = {
       displayValue: { ar: 'Full Stack', en: 'Full Stack' },
       label: { ar: 'تغطية متكاملة (Full Stack)', en: 'Full Stack Delivery' },
       description: {
-        ar: 'واجهات API خلفية + ويب (Angular) + موبايل (Flutter)',
-        en: 'Backend APIs + Web (Angular) + Mobile (Flutter)',
+        ar: 'واجهات ASP.NET Core + ويب (React & Angular) + موبايل (Flutter)',
+        en: 'ASP.NET Core APIs + Web (React & Angular) + Mobile (Flutter)',
       },
     },
     {
@@ -216,8 +216,8 @@ export const ABOUT_DATA = {
   } satisfies LocalizedText,
   paragraphs: [
     {
-      ar: 'مطور برمجيات متكامل (Full Stack) أبني أنظمة إنتاجية شاملة تمتد من قواعد البيانات العلائقية وواجهات ASP.NET Core الآمنة، وصولاً إلى واجهات الويب الاحترافية بـ Angular وتطبيقات الموبايل بـ Flutter، لمعالجة منطق أعمال معقد مثل محاسبة القيد المزدوج، وتعدد المؤسسات، وتتبع الدُفعات (FEFO)، والصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية.',
-      en: 'Full Stack Software Developer building end-to-end production systems—from relational databases and secure ASP.NET Core APIs to responsive Angular web interfaces and Flutter mobile apps—handling complex business logic including double-entry accounting, multi-tenancy, FEFO batch tracking, role-based access control, and geo-based delivery workflows.',
+      ar: 'مطور برمجيات متكامل (Full Stack React & .NET) أبني أنظمة إنتاجية شاملة تمتد من قواعد البيانات العلائقية وواجهات ASP.NET Core الآمنة، وصولاً إلى واجهات ويب عصرية بـ React (مع خبرة عملية في بناء أنظمة Angular أيضاً) وتطبيقات موبايل بـ Flutter، لمعالجة منطق أعمال معقد مثل محاسبة القيد المزدوج، وتعدد المؤسسات، وتتبع الدُفعات (FEFO)، والصلاحيات متعددة الأدوار، وحسابات التوصيل الجغرافية.',
+      en: 'Full Stack React & .NET Developer building end-to-end production systems—from relational databases and secure ASP.NET Core APIs to modern React web interfaces (alongside hands-on experience delivering Angular systems) and Flutter mobile apps—handling complex business logic including double-entry accounting, multi-tenancy, FEFO batch tracking, role-based access control, and geo-based delivery workflows.',
     },
   ] satisfies LocalizedText[],
   quickInfoTitle: {
@@ -239,7 +239,7 @@ export const ABOUT_DATA = {
     },
     {
       label: { ar: 'التخصص الأساسي', en: 'Primary Focus' },
-      value: { ar: 'Full Stack (ASP.NET Core, Angular & Flutter)', en: 'Full Stack (ASP.NET Core, Angular & Flutter)' },
+      value: { ar: 'Full Stack React & .NET (+ Angular & Flutter)', en: 'Full Stack React & .NET (+ Angular & Flutter)' },
     },
     {
       label: { ar: 'اللغات', en: 'Languages' },
@@ -335,8 +335,8 @@ export const SECTION_HEADERS = {
     eyebrow: { ar: 'تواصل معي', en: 'Get in Touch' } satisfies LocalizedText,
     title: { ar: 'لنناقش مشروعك أو الفرصة القادمة', en: "Let's Discuss Your Next Project or Role" } satisfies LocalizedText,
     subtitle: {
-      ar: 'هل لديك فرصة عمل Full Stack أو مشروع نظام متكامل؟ دعنا نتحدث.',
-      en: 'Have a Full Stack opportunity or an end-to-end system project? Let\'s talk.',
+      ar: 'هل لديك فرصة عمل Full Stack React & .NET أو مشروع نظام متكامل؟ دعنا نتحدث.',
+      en: "Have a Full Stack React & .NET opportunity or an end-to-end system project? Let's talk.",
     } satisfies LocalizedText,
   },
 };
@@ -383,7 +383,7 @@ export const CONTACT_DATA = {
     submitting: { ar: 'جاري الإرسال...', en: 'Sending...' } satisfies LocalizedText,
   },
   inquiryTypes: [
-    { value: 'job' as ContactMessageType, label: { ar: 'فرصة وظيفية (Full Stack)', en: 'Job Opportunity (Full Stack)' } },
+    { value: 'job' as ContactMessageType, label: { ar: 'فرصة وظيفية (Full Stack React & .NET)', en: 'Job Opportunity (Full Stack React & .NET)' } },
     { value: 'freelance' as ContactMessageType, label: { ar: 'تطوير نظام متكامل (مشروع)', en: 'End-to-End System Project' } },
     { value: 'consultation' as ContactMessageType, label: { ar: 'استشارة تقنية أو تعاون', en: 'Technical Consultation / Collaboration' } },
   ],
