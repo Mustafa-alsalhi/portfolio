@@ -9,7 +9,7 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { COMMON_UI, HERO_DATA } from '../../../../core/data/portfolio.data';
+import { COMMON_UI, HERO_DATA, PROJECTS_DATA } from '../../../../core/data/portfolio.data';
 import { SITE_CONFIG } from '../../../../core/data/site.config';
 import { LanguageService } from '../../../../core/services/language.service';
 
@@ -231,8 +231,10 @@ export class HeroComponent implements OnInit {
   protected readonly projectCount = signal(0);
 
   ngOnInit(): void {
+    const target = PROJECTS_DATA.length;
+
     if (!isPlatformBrowser(this.platformId)) {
-      this.projectCount.set(4);
+      this.projectCount.set(target);
       return;
     }
 
@@ -241,13 +243,12 @@ export class HeroComponent implements OnInit {
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (reducedMotion) {
-      this.projectCount.set(4);
+      this.projectCount.set(target);
       return;
     }
 
     let rafId = 0;
     const duration = 800;
-    const target = 4;
     const start = performance.now();
 
     const step = (now: number) => {

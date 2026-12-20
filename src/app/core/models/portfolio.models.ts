@@ -82,6 +82,8 @@ export interface ProjectItem {
   topTech: string[];
   allTech: string[];
   githubUrl: string;
+  isPrivate?: boolean;
+  privateNote?: LocalizedText;
   liveDemoUrl: string;
   caseStudy: {
     objective: LocalizedText;

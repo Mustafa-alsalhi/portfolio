@@ -178,20 +178,20 @@ export const SERVICES_DATA: readonly ServiceItem[] = [
     ],
   },
   {
-    id: 'angular-frontend',
+    id: 'react-frontend',
     icon: 'angular',
     title: {
-      ar: 'واجهات الويب الاحترافية بـ Angular',
-      en: 'Enterprise Angular Web Interfaces',
+      ar: 'واجهات الويب الاحترافية بـ React',
+      en: 'Enterprise React Web Interfaces',
     },
     description: {
-      ar: 'تصميم وبناء لوحات التحكم ومنصات SaaS وERP بـ Angular الحديث وSignals، مع دعم كامل للغتين (RTL/LTR)، إمكانية الوصول (a11y)، وأداء سلس.',
-      en: 'Architecting and building SaaS/ERP dashboards and interactive web apps with modern Angular & Signals, full RTL/LTR support, accessibility, and smooth performance.',
+      ar: 'تصميم وبناء لوحات التحكم ومنصات SaaS وERP بـ React 18 وTypeScript وRedux Toolkit، مع دعم كامل للغتين (RTL/LTR)، إمكانية الوصول (a11y)، وأداء سلس.',
+      en: 'Architecting and building SaaS/ERP dashboards and interactive web apps with React 18, TypeScript & Redux Toolkit, full RTL/LTR support, accessibility, and smooth performance.',
     },
     deliverables: [
-      { ar: 'مكونات Standalone وSignals عالية التنظيم', en: 'Modular Standalone & Signals architecture' },
+      { ar: 'مكونات معيارية وإدارة حالة بـ Redux Toolkit وReact Query', en: 'Modular components with Redux Toolkit & React Query' },
       { ar: 'دعم ثنائي اللغة RTL/LTR بدون كسر للتخطيط', en: 'Native bilingual RTL/LTR logical layouts' },
-      { ar: 'نماذج تفاعلية معقدة وإدارة صلاحيات UI', en: 'Complex Reactive Forms & role-based UI guards' },
+      { ar: 'نماذج تفاعلية معقدة وإدارة صلاحيات UI', en: 'Complex forms & role-based UI guards' },
     ],
   },
   {

@@ -9,6 +9,93 @@ export const PROJECT_CATEGORIES: readonly ProjectCategoryFilter[] = [
 
 export const PROJECTS_DATA: readonly ProjectItem[] = [
   {
+    slug: 'multi-vendor-shop-react-laravel',
+    title: {
+      ar: 'منصة تجارة إلكترونية متعددة البائعين ونظام توصيل متكامل',
+      en: 'Multi-Vendor E-Commerce & Delivery Platform',
+    },
+    subtitle: {
+      ar: 'منصة متعددة الأنشطة (متاجر، مطاعم، سوبرماركت) بـ React 18 وLaravel RESTful API',
+      en: 'Multi-Activity Commerce & Delivery Ecosystem (React 18 + Laravel RESTful API)',
+    },
+    category: 'web-mobile',
+    categoryLabel: {
+      ar: 'منصات ويب وموبايل',
+      en: 'Web & Mobile',
+    },
+    accentColor: '#38BDF8',
+    previewImage: '',
+    summary: {
+      ar: 'منصة تجارة إلكترونية وتوصيل متعددة البائعين والأنشطة (متاجر، مطاعم، سوبرماركت) مبنية بـ React 18 وLaravel RESTful API، تضم 4 لوحات تحكم (المدير، البائع، المندوب، العميل)، مصادقة WhatsApp OTP، خرائط Leaflet لحساب رسوم التوصيل بالمسافة، ونظام محادثة مدمج.',
+      en: 'Full-stack multi-vendor & multi-activity e-commerce and delivery platform (stores, restaurants, supermarkets) built with React 18 and Laravel RESTful API, featuring 4 RBAC dashboards, WhatsApp OTP auth, Leaflet distance-based delivery pricing, and built-in messaging.',
+    },
+    topTech: ['React 18', 'Laravel', 'MySQL'],
+    allTech: [
+      'React 18',
+      'Vite',
+      'Redux Toolkit',
+      'React Query',
+      'React Router v6',
+      'Tailwind CSS',
+      'Laravel',
+      'PHP 8.2+',
+      'RESTful API',
+      'Laravel Sanctum',
+      'Eloquent ORM',
+      'MySQL',
+      'Leaflet',
+      'React-Leaflet',
+      'Framer Motion',
+      'Headless UI',
+      'React Hook Form',
+      'Quick Connect API (WhatsApp OTP)',
+    ],
+    githubUrl: '',
+    isPrivate: true,
+    privateNote: {
+      ar: 'الكود خاص — متاح للعرض عند الطلب',
+      en: 'Private repo — available upon request',
+    },
+    liveDemoUrl: '',
+    caseStudy: {
+      objective: {
+        ar: 'بناء منصة مركزية موحدة تربط المتاجر والمطاعم والسوبرماركت بالعملاء ومناديب التوصيل، مع واجهات عرض مخصصة حسب نوع النشاط ودورة طلب وتوصيل موثقة وآمنة.',
+        en: 'Building a unified platform connecting multi-activity vendors (stores, restaurants, supermarkets) with customers and delivery drivers, with activity-specific UI layouts and a verified end-to-end delivery workflow.',
+      },
+      angularRole: {
+        ar: 'تطوير واجهة React 18 تفاعلية سريعة بـ Vite وRedux Toolkit وReact Query وTailwind CSS وFramer Motion وHeadless UI، مع خرائط React-Leaflet ونماذج React Hook Form.',
+        en: 'Engineered a responsive React 18 SPA using Vite, Redux Toolkit, React Query, Tailwind CSS, Framer Motion, and Headless UI, integrated with React-Leaflet maps and React Hook Form.',
+      },
+      features: [
+        {
+          ar: 'نظام متعدد البائعين والأنشطة الديناميكية (متاجر بمقاسات وألوان، مطاعم بوقت التحضير والإضافات، فئات متداخلة، بنرات مخصصة، عروض وكوبونات خصم).',
+          en: 'Multi-vendor & dynamic activity engine (stores with sizes/colors, restaurants with prep time & add-ons, nested categories, custom banners, offers & promo coupons).',
+        },
+        {
+          ar: 'أربع لوحات تحكم مستقلة بصلاحيات RBAC: المدير، البائع، مندوب التوصيل، وواجهة العميل (سلة، مفضلة، تتبع الطلب).',
+          en: 'Four dedicated RBAC portals: Admin, Vendor, Delivery Driver, and Customer storefront (cart, wishlist, live order tracking).',
+        },
+        {
+          ar: 'مصادقة Laravel Sanctum وتحقق عبر WhatsApp OTP (Quick Connect API) لتسجيل الحسابات واستعادة كلمة المرور، مع دعم أرقام +967 وتحويل الأرقام العربية تلقائياً.',
+          en: 'Laravel Sanctum authentication & WhatsApp OTP verification (Quick Connect API) for onboarding and password recovery, supporting +967 numbers and automatic Arabic-to-Western digit conversion.',
+        },
+        {
+          ar: 'خرائط تفاعلية (Leaflet & React-Leaflet) لحساب تكلفة التوصيل تلقائياً حسب المسافة الفعلية بالكيلومتر والضرائب، وتأكيد الاستلام عبر كود تسليم من 6 أرقام (delivery_code).',
+          en: 'Interactive Leaflet & React-Leaflet maps for automatic distance-based delivery fee (km) & tax calculation, plus 6-digit delivery confirmation code (delivery_code).',
+        },
+        {
+          ar: 'نظام محادثة مدمج للتواصل المباشر بين العملاء والبائعين وإدارة المنصة.',
+          en: 'Built-in real-time messaging connecting customers, vendors, and platform support.',
+        },
+      ],
+      metrics: [
+        { value: 4, label: { ar: 'لوحات تحكم RBAC', en: 'RBAC Dashboards' } },
+        { value: 6, label: { ar: 'أرقام كود التسليم', en: 'Digit Delivery OTP' } },
+      ],
+      screenshots: [],
+    },
+  },
+  {
     slug: 'pharmaplus-erp',
     title: {
       ar: 'PharmaPlus',
@@ -141,77 +228,6 @@ export const PROJECTS_DATA: readonly ProjectItem[] = [
     },
   },
   {
-    slug: 'shopping-platform',
-    title: {
-      ar: 'منصة التجارة الإلكترونية والتوصيل متعددة المتاجر (متجر أصالة)',
-      en: 'Multi-Vendor E-Commerce & Delivery Platform (Asalah Store)',
-    },
-    subtitle: {
-      ar: 'منصة ويب وتطبيق موبايل مرتبطان على نفس الـ Backend',
-      en: 'Unified Web & Mobile Multi-Vendor Commerce & Delivery Ecosystem',
-    },
-    category: 'web-mobile',
-    categoryLabel: {
-      ar: 'منصات ويب وموبايل',
-      en: 'Web & Mobile',
-    },
-    date: {
-      ar: 'أبريل – يوليو 2026',
-      en: 'Apr – Jul 2026',
-    },
-    accentColor: '#22D3EE',
-    previewImage: '',
-    summary: {
-      ar: 'منصة ويب وتطبيق موبايل مرتبطان على نفس الـ Backend تدعم تعدد المتاجر (Multi-Vendor) ونظام توصيل متكامل بواجهات مخصصة للعملاء والتجار والمناديب والإدارة، مع تتبع فوري وحساب رسوم التوصيل حسب المسافة الجغرافية.',
-      en: 'Unified web platform and mobile application sharing a single backend, featuring multi-vendor storefronts and integrated delivery with dedicated portals for customers, merchants, couriers, and admins, real-time tracking, and distance-based delivery pricing.',
-    },
-    topTech: ['Angular 18', 'ASP.NET Core 8', 'Tailwind CSS'],
-    allTech: [
-      'Angular 18',
-      'ASP.NET Core 8',
-      'C#',
-      'EF Core',
-      'SQL Server',
-      'MySQL',
-      'RESTful API',
-      'JWT',
-      'Tailwind CSS',
-      'Leaflet',
-      'Railway',
-    ],
-    githubUrl: 'https://github.com/Mustafa-alsalhi/shopping_platform',
-    liveDemoUrl: '',
-    caseStudy: {
-      objective: {
-        ar: 'توحيد تجربة التسوق متعدد المتاجر مع منظومة توصيل ذكية تحسب التكلفة جغرافياً وتتيح متابعة الطلب لحظياً عبر الويب والموبايل.',
-        en: 'Unify multi-vendor shopping with an intelligent delivery workflow that calculates fees by geographic distance and tracks orders across web and mobile.',
-      },
-      angularRole: {
-        ar: 'تصميم وتنفيذ واجهات Angular 18 وTailwind CSS لكل من متجر العملاء ولوحات تحكم التجار والإدارة، مع دمج خرائط Leaflet لتحديد المواقع وحساب المسافات.',
-        en: 'Designed and implemented Angular 18 + Tailwind CSS interfaces for customer storefronts, merchant consoles, and admin dashboards with Leaflet map integration.',
-      },
-      features: [
-        {
-          ar: 'منصة ويب وتطبيق موبايل متصلان بواجهة RESTful API موحدة وموثقة.',
-          en: 'Web platform and mobile app connected to a single unified RESTful API backend.',
-        },
-        {
-          ar: 'أربع واجهات متكاملة: العملاء، التجار، المناديب، ولوحة الإدارة المركزية.',
-          en: 'Four dedicated role experiences: Customers, Merchants, Couriers, and Central Admin.',
-        },
-        {
-          ar: 'تتبع فوري لحالة الطلبات وحساب رسوم التوصيل تلقائياً حسب المسافة الجغرافية عبر Leaflet.',
-          en: 'Real-time order tracking and automated geolocation distance-based delivery fee calculation via Leaflet.',
-        },
-        {
-          ar: 'نشر سحابي جاهز للإنتاج على منصة Railway.',
-          en: 'Production cloud deployment configured and hosted on Railway.',
-        },
-      ],
-      screenshots: [],
-    },
-  },
-  {
     slug: 'hotelpro',
     title: {
       ar: 'HotelPro',
@@ -236,12 +252,12 @@ export const PROJECTS_DATA: readonly ProjectItem[] = [
       ar: 'نظام متكامل لإدارة الفنادق والضيافة يغطي الحجوزات، الغرف، الاستقبال، الصيانة، الفواتير، المخزون، الموارد البشرية، التسعير الديناميكي، والتقارير المالية، مع 9 أدوار بأكثر من 50 صلاحية، دعم ثنائي اللغة، واختبارات وحدات.',
       en: 'End-to-end hotel & hospitality management system covering reservations, rooms, front desk, maintenance, billing, inventory, HR, dynamic pricing, and financial reporting, secured by 9 roles with 50+ permissions, bilingual UI, and unit tests.',
     },
-    topTech: ['Angular 21', 'Angular Material', 'ASP.NET Core 10 Web API'],
+    topTech: ['React 18', 'TypeScript', 'ASP.NET Core 10 Web API'],
     allTech: [
-      'Angular 21',
-      'Angular Material',
-      'ASP.NET Core 10 Web API',
+      'React 18',
       'TypeScript',
+      'Tailwind CSS',
+      'ASP.NET Core 10 Web API',
       'C#',
       'EF Core 10',
       'SQL Server',
@@ -257,8 +273,8 @@ export const PROJECTS_DATA: readonly ProjectItem[] = [
         en: 'Automate all hotel front-office, back-office, and financial workflows in a secure bilingual platform with flexible pricing and fine-grained staff permissions.',
       },
       angularRole: {
-        ar: 'تطوير واجهات Angular 21 وAngular Material تفاعلية للاستقبال، مخطط الغرف والحجوزات، لوحات التقارير، وتطبيق حراسة المسارات وفق أكثر من 50 صلاحية.',
-        en: 'Built interactive Angular 21 & Angular Material modules for front desk, room/reservation calendars, financial dashboards, and route/UI guards enforcing 50+ permissions.',
+        ar: 'تطوير واجهات React 18 وTypeScript تفاعلية للاستقبال، مخطط الغرف والحجوزات، لوحات التقارير، وتطبيق حراسة المسارات وفق أكثر من 50 صلاحية.',
+        en: 'Built interactive React 18 & TypeScript modules for front desk, room/reservation calendars, financial dashboards, and route/UI guards enforcing 50+ permissions.',
       },
       features: [
         {

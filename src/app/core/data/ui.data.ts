@@ -145,10 +145,10 @@ export const HERO_DATA = {
   archLayers: [
     {
       badge: 'UI',
-      title: 'Angular 21 + Signals',
+      title: 'React 18 + TypeScript',
       subtitle: {
-        ar: 'واجهات RTL/LTR سريعة ومكونات Standalone',
-        en: 'Standalone components & responsive RTL/LTR UI',
+        ar: 'واجهات RTL/LTR سريعة ومكونات معيارية',
+        en: 'Modular components & responsive RTL/LTR UI',
       } satisfies LocalizedText,
     },
     {
@@ -266,14 +266,14 @@ export const ABOUT_DATA = {
     {
       icon: 'angular',
       title: {
-        ar: 'واجهات ويب احترافية بـ Angular',
-        en: 'Enterprise Angular Web Interfaces',
+        ar: 'واجهات ويب احترافية بـ React',
+        en: 'Enterprise React Web Interfaces',
       },
       description: {
-        ar: 'بناء تطبيقات ويب ولوحات تحكم عالية الأداء باستخدام Angular الحديث وSignals وReactive Forms مع دعم سلس للغتين (RTL/LTR).',
-        en: 'Building high-performance web apps and dashboards with modern Angular, Signals, and Reactive Forms with seamless RTL/LTR support.',
+        ar: 'بناء تطبيقات ويب ولوحات تحكم عالية الأداء باستخدام React 18 وTypeScript وRedux Toolkit وReact Query مع دعم سلس للغتين (RTL/LTR).',
+        en: 'Building high-performance web apps and dashboards with React 18, TypeScript, Redux Toolkit, and React Query with seamless RTL/LTR support.',
       },
-      highlights: ['Angular 18/21', 'Signals', 'Strict TypeScript', 'Tailwind CSS'],
+      highlights: ['React 18', 'TypeScript', 'Redux Toolkit', 'Tailwind CSS'],
     },
     {
       icon: 'layers',
@@ -343,7 +343,7 @@ export const SECTION_HEADERS = {
 
 export const PROJECT_MODAL_LABELS = {
   objective: { ar: 'هدف النظام', en: 'System Objective' } satisfies LocalizedText,
-  angularRole: { ar: 'دور Angular والواجهة الأمامية', en: 'Angular & Frontend Architecture' } satisfies LocalizedText,
+  angularRole: { ar: 'دور الواجهة الأمامية والـ UI', en: 'Frontend & UI Architecture' } satisfies LocalizedText,
   features: { ar: 'المميزات والقدرات الأساسية', en: 'Key Capabilities & Features' } satisfies LocalizedText,
   techStack: { ar: 'التقنيات المستخدمة', en: 'Technology Stack' } satisfies LocalizedText,
   screenshots: { ar: 'معاينة الشاشات', en: 'Interface Preview' } satisfies LocalizedText,

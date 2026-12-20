@@ -63,14 +63,27 @@ import { ProjectPreviewComponent } from '../project-preview/project-preview.comp
           </svg>
         </button>
 
-        <a
-          [href]="project().githubUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3.5 py-2.5 text-xs font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
-        >
-          <span>{{ lang.t(labels.githubLabel) }}</span>
-        </a>
+        @if (hasGithub()) {
+          <a
+            [href]="project().githubUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3.5 py-2.5 text-xs font-semibold text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]"
+          >
+            <span>{{ lang.t(labels.githubLabel) }}</span>
+          </a>
+        } @else {
+          <span
+            class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2.5 text-xs font-semibold text-amber-400"
+            [title]="project().privateNote ? lang.t(project().privateNote!) : ''"
+          >
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            <span>{{ lang.isRtl() ? 'مستودع خاص' : 'Private' }}</span>
+          </span>
+        }
 
         @if (hasLiveDemo()) {
           <a
@@ -93,6 +106,10 @@ export class ProjectCardComponent {
 
   readonly project = input.required<ProjectItem>();
   readonly selectProject = output<{ project: ProjectItem; triggerEl: HTMLElement | null }>();
+
+  protected readonly hasGithub = computed(() =>
+    isConfiguredUrl(this.project().githubUrl),
+  );
 
   protected readonly hasLiveDemo = computed(() =>
     isConfiguredUrl(this.project().liveDemoUrl),
